@@ -17,7 +17,7 @@ jobs:
           persist-credentials: true
           fetch-depth: 0
 
-      - uses: yogeshwaran01/github-stats-terminal-style@master
+      - uses: yogeshwaran01/github-stats-terminal-style@v1.0.0
         with:
           username: 4444ji
           theme: tokyonight
